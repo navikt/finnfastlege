@@ -3,7 +3,7 @@ import "core-js/stable";
 import React from "react";
 import { createRoot } from "react-dom/client";
 import "./styles/styles.css";
-import "@navikt/ds-css";
+import "@navikt/ds-css/dist/index.css";
 import FastlegeContainer from "./containers/FastlegeContainer";
 import { minutesToMillis } from "@/utils/timeUtils";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
